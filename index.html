@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div >
+        <nav class="position-fixed top-0 w-100 bg-white">
+            <ul class="d-flex justify-content-evenly m-1 p-0 justify-content-lg-between align-items-center gap-1 gap-lg-5 nav-ms-auto">
+                <li >
+                    <img class="logo" src="/media/logo.png" alt="logo_sito">
+                </li>
+                
+                <li class="nav-item dropdown">
+                    
+                    <a class="nav-link dropdown-toggle menu" data-bs-toggle="dropdown" role="button"
+                    aria-expanded="false"  href="#">GENERI</a>
+                    
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">ANIMAZIONE</a></li>
+                        <li><a class="dropdown-item" href="#">AZIONE</a></li>
+                        <li><a class="dropdown-item" href="#">AVVENTURA</a></li>
+                        <li><a class="dropdown-item" href="#">HORROR</a></li>
+                        <li><a class="dropdown-item" href="#">GIALLO</a></li>
+                        <li><a class="dropdown-item" href="#">THRILLER</a></li>
+                    </ul>
+                    
+                </li>
+                
+                <li>
+                    <a href="#">NUOVE USCITE</a>
+                </li>
+                
+                <li>
+                    <a href="#">CLASSIFICHE</a>
+                </li>
+                
+                <li>
+                    <input class="d-lg-block d-none barra" type="text" placeholder="Cerca nel Blog">
+                    
+                    <button class="btn btn-outline-secondary d-md-none" type="button" 
+                    data-bs-toggle="collapse" data-bs-target="#barraRicerca" 
+                    aria-expanded="false" aria-controls="barraRicerca">
+                    <i class="bi bi-search"></i>
+                </button>
+                
+                <div class="collapse d-md-block d-lg-none" id="barraRicerca">
+                    <form class="d-flex justify-content-start mt-2">
+                        <input class="form-control me-2" type="search" placeholder="Cerca nel Blog" aria-label="Search">
+                        
+                    </form>
+                    
+                    
+                </li>
+                
+                
+            </ul>
+            
+        </nav>
+        
+        <header class="d-flex align-items-center justify-content-center vh-100 vh-lg-100 sfondo ">
+            
+            <h1 class="nome">CINEBLOG</h1>
+            
+        </header>
+        
+        <h2 class="text-center mt-5 mb-5">I 3 CONSIGLI DEL MESE</h2>
+        
+        <div class="container-fluid "> 
+            
+            <div class="row ">
+                
+                <div class="col-12 col-lg-4 align-items-center d-flex flex-column ">
+                    
+                    <a href="https://www.rottentomatoes.com" target="_blank"><img class="locandina mt-lg-4" src="/media/locandina_1.jpg" alt="Voglio_mangiare_il_tuo_pancreas"></a>
+                    
+                    <h2 >Voglio mangiare il tuo pancreas</h2>
+                    
+                    <p>La storia segue un liceale distaccato e introverso che trova per caso il diario segreto di una sua compagna di classe, la solare Sakura Yamauchi. Nel diario scopre che la ragazza soffre di una malattia terminale al pancreas e che le resta poco da vivere. Nonostante le personalità opposte, tra i due nasce un legame profondo e insolito.</p>
+                    
+                </div>
+                
+                <div class="col-12 col-lg-4  align-items-center d-flex flex-column ">
+                    
+                    <a href="https://www.rottentomatoes.com" target="_blank">
+                        <img class="locandina mt-4" src="/media/locandina_2.jpg" alt="shutter_island"></a>
+                        
+                        <h2 >Shutter Island</h2>
+                        
+                        <p>Un medico psichiatra viene inviato su un'isola per indagare su una paziente che è scomparsa. Tuttavia, man mano che procede, si rende conto che l'isola è un luogo misterioso e inquietante, con un ambiente che sembra non essere del tutto reale.</p>
+                    </div>
+                    
+                    <div class="col-12 col-lg-4 align-items-center d-flex flex-column ">
+                        
+                        <a href="https://www.rottentomatoes.com" target="_blank">
+                            <img class="locandina mt-4" src="/media/locandina_3.jpg" alt="Il_Signore_degli_Anelli_Il_Ritorno_del_Re"></a>
+                            
+                            <h2 >Il Signore degli Anelli: Il Ritorno del Re</h2>
+                            
+                            <p>Il film racconta la storia di Frodo Baggins, un hobbit che riceve un anello magico e deve distruggerlo per salvare la Terra di Mezzo. Il viaggio è lungo e pericoloso, ma Frodo è determinato a completare il suo compito.</p>
+                            
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <section class="form">
+                
+                <div class="d-flex align-items-center justify-content-center mt-5 flex-column">
+                    
+                    <h2>ENTRA NEL NOSTRO TEAM</h2>
+                    
+                    <p class="m-2">Compila il form qui sotto per diventare parte del nostro team!</p>
+                    
+                    
+                    
+                    <input type="email" name="E-mail" id="email" placeholder="E-mail" class="email">
+                    
+                    
+                    
+                    <input type="password" placeholder="Password" class="password">
+                    
+                    
+                    <button type="button" class="btn btn-danger mt-3" data-bs-toggle="modal" data-bs-target="#candidatura">Invia</button>
+                    
+                    <div class="modal fade" id="candidatura" tabindex="-1" aria-labelledby="candidaturaLabel">
+                        
+                        <div class="modal-dialog">
+                            
+                            <div class="modal-content">
+                                
+                                <div class="modal-header">
+                                    
+                                    <h1 class="modal-title fs-5"> Ben Fatto! </h1>
+                                    
+                                    
+                                </div>
+                                <div class="modal-body">
+                                    <p>Candidatura inviata con successo! Ti contatteremo nel caso saremo interessati.</p>
+                                    
+                                </div>
+                                
+                                <div class="modal-footer">
+                                    
+                                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Chiudi</button>
+                                    
+                                </div>
+                                
+                            </div>
+                            
+                        </div>
+                    </div>
+                </div>
+                
+            </section>
+            
+            <footer class="container-fluid bg-dark text-white mt-4">
+                
+                <div class="row">
+                    
+                    <div class="d-flex flex-column flex-lg-row justify-content-center align-items-center mt-3">
+                        
+                        <div class="col-12 col-lg-4 d-flex flex-column justify-content-center align-items-center mb-3 mb-lg-0">
+                            
+                            <p class="iva">P.IVA:95408360550</p>
+                            
+                        </div>
+                        
+                        <div class="col-12 col-lg-4  d-flex flex-column justify-content-center align-items-center mb-3 mb-lg-0">
+                            
+                            <h3>Chi sono?</h3>
+                            
+                            <p>Il fondatore del sito è Ressa Nicolas,affascinato da sempre dal mondo del cinema. Grazie alla sua passione e competenza, ha creato questo sito per condividere la sua conoscenza e apprezzamento per il cinema.</p>
+                            
+                        </div>
+                        
+                        
+                        <div class="col-12 col-lg-4 d-flex justify-content-center align-items-center mb-3 mb-lg-0">
+                            
+                            <h3>Link Utili</h3>
+                            
+                            
+                            
+                            <a href="https://www.instagram.com/" target="_blank"> <i class="bi bi-instagram icona"></i></a>
+                            
+                            <a href="https://x.com/?lang=it" target="_blank"><i class="bi bi-twitter icona"></i></a>
+                            
+                            <a href="https://www.youtube.com/"> <i class="bi bi-youtube icona"></i></a>
+                            
+                            <a href="https://www.twitch.tv/"> <i class="bi bi-twitch icona"></i></a>
+                            
+                            
+                            
+                            
+                            
+                            
+                        </div>
+                        
+                        
+                    </div>
+                </div>
+                
+            </footer>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        </body>
+        </html>

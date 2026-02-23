@@ -1,0 +1,115 @@
+.logo{
+    width: 100px;
+    height: 100px;
+}
+li{
+    list-style: none;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.nome{
+    font-size: 250px;
+    font-family: 'EB Garamond', serif;
+    font-weight: 700;
+    color: rgb(rgb(22, 22, 22), rgb(18, 19, 18), rgb(23, 23, 24));
+    
+}
+.sfondo{
+    background-image: linear-gradient(-45deg, white, lightgray, gray, darkgray, black);
+    height: 100vh;
+    animation-name: gradiente;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    background-size: 300% 300%;
+}
+
+@keyframes gradiente{
+     0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.locandina{
+    height: 700px;
+    width: 500px;
+}
+
+.email{
+   box-sizing: border-box;
+   font-size: 16px;
+   border: 1px solid #ccc;
+   padding: 10px;
+   border-radius: 5px;
+}
+
+.password{
+    box-sizing: border-box;
+   font-size: 16px;
+   border: 1px solid #ccc;
+   padding: 10px;
+   border-radius: 5px;
+}
+
+.form{
+    margin-top: 150px;
+}
+
+.icona{
+    font-size: 30px;
+    color: white;
+    margin-left: 25px;
+}
+
+.iva{
+    font-size: 20px;
+    margin-left: 25px;
+}
+
+@media (max-width: 1024px ) {
+    .nome {
+        font-size: 75px;
+    }
+    .locandina {
+        height: 350px;
+        width: 250px;
+    }
+    .form {
+        margin-top: 50px;
+    }
+    .logo {
+        width: 40px;
+        height: 40px;
+    }
+    .icona {
+        font-size: 20px;
+        margin-left: 10px;
+    }
+    .iva {
+        font-size: 15px;
+        margin-left: 10px;
+    }
+    
+}
+
+@media (min-width: 1440px ){
+
+    .locandina{
+        height: 650px;
+        width: 450px;
+    }
+} 
+
+
+
+
+
